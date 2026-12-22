@@ -1,0 +1,24 @@
+name: Comprobar E1
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.14']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install .
+      - run: python -m unittest -v
+      - run: python grafica.py && git diff --exit-code -- datos/resultados.svg
+      - name: Reproducir los cuatro informes
+        run: |
+          e1 g14 datos/ciclos.csv datos/banco.toml | diff - G14.md
+          e1 pares sintetico.csv | diff - informe.md
+          e1 potencia --mejora .1 --discordancia .3 | diff - POTENCIA.md
+          e1 lerobot datos/lerobot_a.json datos/lerobot_b.json | diff - LEROBOT.md

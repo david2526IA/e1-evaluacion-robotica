@@ -1,0 +1,9 @@
+sesion,par,politica,orden,config,checkpoint_sha256,exito,segundos,fallo,clip
+s1,p1,A,1,base,,0,5,deslizamiento,
+s1,p1,B,2,ajuste,,1,4,,
+s2,p2,B,1,ajuste,,1,4,,
+s2,p2,A,2,base,,1,5,,
+s3,p3,A,1,base,,0,6,agarre vacío,
+s3,p3,B,2,ajuste,,1,5,,
+s4,p4,B,1,ajuste,,0,7,deslizamiento,
+s4,p4,A,2,base,,0,7,deslizamiento,

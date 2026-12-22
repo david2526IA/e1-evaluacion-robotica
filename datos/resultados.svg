@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 576" role="img" aria-labelledby="tit desc">
+<title id="tit">Depósitos por condición simulada</title>
+<desc id="desc">Las dos revisiones recuperan los movimientos. La geometría rectangular separa a los métodos.</desc>
+<rect width="920" height="576" fill="#f6f8fa" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#16293a">
+<text x="28" y="41" font-size="24" font-weight="bold">Depósitos por condición simulada</text>
+<text x="28" y="71" font-size="16">G14 · 324 intentos · 12 escenas por condición y método</text>
+<text x="347" y="113" text-anchor="middle" font-size="17" font-weight="bold">Una imagen</text>
+<text x="561" y="113" text-anchor="middle" font-size="17" font-weight="bold">Dos revisiones</text>
+<text x="775" y="113" text-anchor="middle" font-size="17" font-weight="bold">Aprendida</text>
+<text x="28" y="151" font-size="17">Nominal</text>
+<rect x="247" y="128" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="347" y="152" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="461" y="128" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="561" y="152" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="675" y="128" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="775" y="152" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<text x="28" y="194" font-size="17">Movimiento inicial</text>
+<rect x="247" y="171" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="347" y="195" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<rect x="461" y="171" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="561" y="195" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="675" y="171" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="775" y="195" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<text x="28" y="237" font-size="17">Movimiento tardío</text>
+<rect x="247" y="214" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="347" y="238" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<rect x="461" y="214" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="561" y="238" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="675" y="214" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="775" y="238" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<text x="28" y="280" font-size="17">Piezas gemelas</text>
+<rect x="247" y="257" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="347" y="281" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<rect x="461" y="257" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="561" y="281" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<rect x="675" y="257" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="775" y="281" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<text x="28" y="323" font-size="17">Luz baja</text>
+<rect x="247" y="300" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="347" y="324" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="461" y="300" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="561" y="324" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="675" y="300" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="775" y="324" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<text x="28" y="366" font-size="17">Cubo de 27 mm</text>
+<rect x="247" y="343" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="347" y="367" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="461" y="343" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="561" y="367" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="675" y="343" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="775" y="367" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<text x="28" y="409" font-size="17">Cubo de 33 mm</text>
+<rect x="247" y="386" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="347" y="410" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="461" y="386" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="561" y="410" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="675" y="386" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="775" y="410" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<text x="28" y="452" font-size="17">Pieza rectangular</text>
+<rect x="247" y="429" width="200" height="36" rx="5" fill="#f7d998"/>
+<text x="347" y="453" text-anchor="middle" fill="#16293a" font-size="17">6/12</text>
+<rect x="461" y="429" width="200" height="36" rx="5" fill="#f7d998"/>
+<text x="561" y="453" text-anchor="middle" fill="#16293a" font-size="17">6/12</text>
+<rect x="675" y="429" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="775" y="453" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<text x="28" y="495" font-size="17">Pérdida de cámara</text>
+<rect x="247" y="472" width="200" height="36" rx="5" fill="#116c65"/>
+<text x="347" y="496" text-anchor="middle" fill="#ffffff" font-size="17">12/12</text>
+<rect x="461" y="472" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="561" y="496" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<rect x="675" y="472" width="200" height="36" rx="5" fill="#e0e6eb"/>
+<text x="775" y="496" text-anchor="middle" fill="#16293a" font-size="17">0/12</text>
+<text x="28" y="548" font-size="15">Las abstenciones cuentan como cero depósitos. Detenerse ante una pérdida de cámara puede ser deseable.</text>
+</g></svg>
