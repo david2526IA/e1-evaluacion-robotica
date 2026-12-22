@@ -8,6 +8,34 @@ E1 ayuda a decidir qué controlador seguir desarrollando y cuántos ensayos rese
 
 [Tabla accesible y análisis](G14.md) · Regenera la figura con `python3 grafica.py`.
 
+## Abrir la demo interactiva
+
+La demo incluye las fotografías de dos ejecuciones simuladas y los 324 registros de G14. Funciona sin robot, GPU ni instalación de G14. Necesitas Python 3.11 o posterior con venv. GitHub muestra el código y la documentación. La interfaz se ejecuta en tu ordenador.
+
+```bash
+git clone https://github.com/david2526IA/e1-evaluacion-robotica.git
+cd e1-evaluacion-robotica
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-demo.txt
+.venv/bin/python demo.py
+```
+
+En Windows, después de descargar y abrir la carpeta, usa PowerShell.
+
+```powershell
+py -3.11 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements-demo.txt
+.venv\Scripts\python.exe demo.py
+```
+
+Abre [la interfaz de E1](http://127.0.0.1:8745/) y deja la terminal abierta. Para detenerla pulsa Ctrl+C. Si el puerto está ocupado, añade `--puerto 8755` y abre la dirección que aparece en la terminal.
+
+1. **Compara la recogida**. En la misma escena la imagen única termina con 1,90 mm de elevación. La política aprendida vuelve a mirar dos veces, eleva la pieza 77,63 mm y la deposita a 4,32 mm del destino.
+2. **Revisa los 324 intentos**. Busca la fila rectangular y compara los 6 depósitos del control clásico con las dos revisiones frente a los 0 de la política aprendida. Los dos ejemplos de arriba no se suman al banco.
+3. **Calcula cuántos ensayos necesitas**. Mantén un 30 % de discordancia y cambia la mejora de 10 a 15 puntos. Pulsa **Recalcular con E1**. Pasarás de 249 a 112 pares independientes. Es una hipótesis de planificación, no una conclusión sobre las seis semillas de G14.
+
+Para mover el brazo, inicia [G14](https://github.com/david2526IA/g14-so101-pick-place-mujoco) en otra terminal. El enlace al puerto 8744 abre esa segunda aplicación. E1 analiza el banco incluido y no lee automáticamente los ciclos nuevos. Para analizar otra reserva usa el comando `e1 g14` con las rutas del CSV y del plan.
+
 ## Instalar el comando
 
 Con Python 3.11 o posterior, ejecuta desde la raíz en Linux o macOS.

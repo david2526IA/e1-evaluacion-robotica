@@ -1,0 +1,17 @@
+{
+  "semilla": 103,
+  "condicion": "desplazamiento_tardio",
+  "clase": "azul",
+  "metodo": "una_imagen",
+  "lado_mm": 30.0,
+  "exito": false,
+  "abstencion": false,
+  "motivo": "elevacion",
+  "duracion_sim_s": 11.1,
+  "error_recogida_inicial_mm": 0.010893546685764881,
+  "error_deposito_mm": 97.06,
+  "elevacion_mm": 1.9,
+  "movimiento_otra_pieza_mm": 0.15,
+  "revisiones": 0,
+  "ms_percepcion": 52.52212100003817
+}

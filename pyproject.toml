@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "e1-evaluacion-robotica"
-version = "1.0.0"
+version = "1.1.0"
 description = "Comparación de políticas robóticas y planificación de ensayos emparejados"
 readme = "README.md"
 requires-python = ">=3.11"
