@@ -1,8 +1,16 @@
-# E1 · Cómo comparar dos políticas de recogida
+# E1 · Evaluación estadística de políticas robóticas y cálculo del tamaño de muestra
 
-E1 ayuda a decidir qué controlador seguir desarrollando y cuántos ensayos reservar para comprobar una mejora. Funciona sin GPU, conexión ni robot. Requiere Python 3.11 o posterior y solo usa la biblioteca estándar.
+[Abrir la demo](#abrir-la-demo-interactiva) · [Instalar la herramienta](#instalar-el-comando) · [Resultados de G14](G14.md) · [Ejemplo con LeRobot](LEROBOT.md)
 
-**Empieza por el [informe de G14](G14.md).** En la simulación del SO-101, dos revisiones visuales consiguen 78 depósitos de 108. La política aprendida consigue 72. Las seis recogidas que explican la diferencia son de piezas rectangulares. Mantendría las dos revisiones como referencia y probaría el modelo aprendido con geometrías nuevas en otra reserva. Entrenarlo con la reserva actual invalidaría la comparación futura.
+Compara el rendimiento de controladores robóticos y estima cuántos ensayos necesitas para detectar una mejora. La interfaz muestra dos recogidas simuladas, desglosa los resultados por escenario y permite cambiar los supuestos del cálculo de potencia.
+
+**Hallazgo en G14.** El control clásico con dos revisiones consiguió 78 depósitos de 108 y la política aprendida, 72. Las seis recogidas de diferencia corresponden a piezas rectangulares. Esta observación permite diseñar una prueba específica con geometrías nuevas.
+
+| Requisitos | Interfaz | Datos admitidos |
+|---|---|---|
+| Python 3.11 o posterior · sin GPU | Navegador local · puerto 8745 | CSV de ensayos y JSON de LeRobot |
+
+La herramienta de terminal utiliza la biblioteca estándar. La interfaz web añade Markdown. Ambas funcionan con los ejemplos incluidos, sin tener que instalar G14.
 
 ![Depósitos por condición y método en la simulación G14](datos/resultados.svg)
 

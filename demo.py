@@ -25,7 +25,7 @@ def pagina(m=10, c=30):
         raise ValueError(
             "La mejora debe estar entre 1 y el porcentaje de discordancia."
         )
-    h = """<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E1 · Evaluación de G14</title>
+    h = """<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>E1 · Comparación de políticas robóticas y cálculo de ensayos</title>
 <style>body{background:#edf3f5;color:#142d40;font:16px/1.5 system-ui;margin:auto;max-width:1040px;padding:24px}section,article{background:white;border-radius:16px;padding:20px;margin:15px 0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px}img{width:100%;border-radius:8px}a,button{background:#05655d;color:white;padding:10px 15px;border-radius:8px;text-decoration:none;border:0;cursor:pointer}h1,h2{line-height:1.2}nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}table{border-collapse:collapse;width:100%;font-size:15px}td,th{padding:9px;border-bottom:1px solid #dae4e9}th{background:#e2f1ef}input{width:65px;font:inherit;padding:5px}section{overflow:auto}b{color:#05655d}code{overflow-wrap:anywhere}p{margin:9px 0}</style>
 <nav><strong>E1 &nbsp; / &nbsp; Evaluación de políticas</strong><a href="http://127.0.0.1:8744/" target="_blank">G14 local · puerto 8744 ↗</a><a href="#banco">324 intentos</a><a href="#plan">Calcular ensayos</a></nav>
 <h1>¿Qué pasa si la pieza se mueve?</h1>Dos ejecuciones grabadas de G14 · SO-101 simulado · pieza azul · desplazamiento de 13 mm · semilla 103<main>"""
