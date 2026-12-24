@@ -133,3 +133,5 @@ La herramienta importa CSV y JSON y genera informes. La captura de vídeo, el co
 El código estadístico adapta funciones de M5. El CSV y el plan de evaluación provienen de G14. Los ejemplos de pares y de LeRobot son ficticios. El paquete no redistribuye los modelos ni el código de LeRobot.
 
 [Cómo contribuir](CONTRIBUTING.md) · [Cambios](CHANGELOG.md) · [Citación](CITATION.cff)
+
+**Autor** [David (@david2526IA)](https://github.com/david2526IA)
